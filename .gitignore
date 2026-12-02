@@ -1,0 +1,48 @@
+# Dependencies & package manager caches
+node_modules/
+.pnpm-store/
+
+# Next.js / frontend build outputs
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Test & Playwright outputs
+playwright-report/
+test-results/
+blob-report/
+
+# Environment & secrets (keep .env.example)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Local AI CLI / tool caches & private planning/reference docs
+.agents/
+Documents/
+Implementation Plans/
+
+# .NET build artifacts (for upcoming backend/)
+bin/
+obj/
+*.user
+*.suo
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.vs/

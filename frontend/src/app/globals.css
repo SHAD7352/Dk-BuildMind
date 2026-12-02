@@ -1,0 +1,225 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  /* Blueprint Precision + Data-Dense Dashboard (Light) */
+  --color-background: #f2f5f9;
+  --color-foreground: #0f172a;
+  --color-card: #ffffff;
+  --color-card-foreground: #0f172a;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #0f172a;
+
+  /* Brand & Structural Navy / Blue / Amber */
+  --color-navy: #10233f;
+  --color-navy-foreground: #ffffff;
+  --color-primary: #1e40af;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #e4efff;
+  --color-secondary-foreground: #10233f;
+  --color-accent: #b45309;
+  --color-accent-surface: #fef3c7;
+  --color-accent-foreground: #ffffff;
+  --color-accent-indicator: #d97706;
+
+  /* Neutral Surfaces & Hairline Grid */
+  --color-muted: #e9eef6;
+  --color-muted-foreground: #475569;
+  --color-border: #cbd5e1;
+  --color-border-strong: #94a3b8;
+  --color-input: #cbd5e1;
+  --color-ring: #1e40af;
+
+  /* Semantic Site Status (>= 4.5:1 paired contrast) */
+  --color-status-on-track: #047857;
+  --color-status-on-track-bg: #ecfdf5;
+  --color-status-on-track-border: #a7f3d0;
+  --color-status-at-risk: #92400e;
+  --color-status-at-risk-bg: #fffbeb;
+  --color-status-at-risk-border: #fde68a;
+  --color-status-critical: #b91c1c;
+  --color-status-critical-bg: #fef2f2;
+  --color-status-critical-border: #fecaca;
+  --color-destructive: #dc2626;
+  --color-destructive-foreground: #ffffff;
+
+  /* Chart Series Tokens */
+  --color-chart-planned: #10233f;
+  --color-chart-earned: #1e40af;
+  --color-chart-actual: #d97706;
+  --color-chart-forecast: #dc2626;
+  --color-chart-grid: #dbeafe;
+
+  /* Sidebar Rail (Consistent Blueprint Navy in both themes) */
+  --color-sidebar: #0c182c;
+  --color-sidebar-foreground: #e2e8f0;
+  --color-sidebar-muted: #94a3b8;
+  --color-sidebar-border: #1e293b;
+  --color-sidebar-active: #1e40af;
+  --color-sidebar-active-border: #f59e0b;
+
+  /* Density & Layout Scales (8px grid, Data-Dense Dial 8/10) */
+  --grid-gap: 8px;
+  --card-padding: 12px;
+  --table-row-height: 36px;
+  --sidebar-width: 240px;
+  --sidebar-collapsed-width: 64px;
+  --header-height: 56px;
+  --font-size-small: 12px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+[data-theme="dark"] {
+  --color-background: #0b1220;
+  --color-foreground: #e6edf7;
+  --color-card: #101e33;
+  --color-card-foreground: #e6edf7;
+  --color-popover: #14243d;
+  --color-popover-foreground: #e6edf7;
+
+  --color-navy: #0c1626;
+  --color-navy-foreground: #e6edf7;
+  --color-primary: #3b82f6;
+  --color-primary-hover: #60a5fa;
+  --color-primary-foreground: #081221;
+  --color-secondary: #1b2d4a;
+  --color-secondary-foreground: #e6edf7;
+  --color-accent: #f59e0b;
+  --color-accent-surface: #451a03;
+  --color-accent-foreground: #081221;
+  --color-accent-indicator: #fbbf24;
+
+  --color-muted: #172742;
+  --color-muted-foreground: #94a3b8;
+  --color-border: #1f3350;
+  --color-border-strong: #334e75;
+  --color-input: #274066;
+  --color-ring: #60a5fa;
+
+  --color-status-on-track: #34d399;
+  --color-status-on-track-bg: #052e22;
+  --color-status-on-track-border: #065f46;
+  --color-status-at-risk: #fbbf24;
+  --color-status-at-risk-bg: #3b2404;
+  --color-status-at-risk-border: #78350f;
+  --color-status-critical: #f87171;
+  --color-status-critical-bg: #3b0d11;
+  --color-status-critical-border: #7f1d1d;
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+
+  --color-chart-planned: #94a3b8;
+  --color-chart-earned: #60a5fa;
+  --color-chart-actual: #fbbf24;
+  --color-chart-forecast: #f87171;
+  --color-chart-grid: #1f3350;
+
+  --color-sidebar: #08101e;
+  --color-sidebar-foreground: #e2e8f0;
+  --color-sidebar-muted: #94a3b8;
+  --color-sidebar-border: #1a2942;
+  --color-sidebar-active: #2563eb;
+  --color-sidebar-active-border: #fbbf24;
+}
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+  --color-card: var(--color-card);
+  --color-card-foreground: var(--color-card-foreground);
+  --color-popover: var(--color-popover);
+  --color-popover-foreground: var(--color-popover-foreground);
+  --color-navy: var(--color-navy);
+  --color-navy-foreground: var(--color-navy-foreground);
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-foreground: var(--color-primary-foreground);
+  --color-secondary: var(--color-secondary);
+  --color-secondary-foreground: var(--color-secondary-foreground);
+  --color-accent: var(--color-accent);
+  --color-accent-surface: var(--color-accent-surface);
+  --color-accent-foreground: var(--color-accent-foreground);
+  --color-accent-indicator: var(--color-accent-indicator);
+  --color-muted: var(--color-muted);
+  --color-muted-foreground: var(--color-muted-foreground);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+  --color-input: var(--color-input);
+  --color-ring: var(--color-ring);
+  --color-status-on-track: var(--color-status-on-track);
+  --color-status-on-track-bg: var(--color-status-on-track-bg);
+  --color-status-on-track-border: var(--color-status-on-track-border);
+  --color-status-at-risk: var(--color-status-at-risk);
+  --color-status-at-risk-bg: var(--color-status-at-risk-bg);
+  --color-status-at-risk-border: var(--color-status-at-risk-border);
+  --color-status-critical: var(--color-status-critical);
+  --color-status-critical-bg: var(--color-status-critical-bg);
+  --color-status-critical-border: var(--color-status-critical-border);
+  --color-destructive: var(--color-destructive);
+  --color-destructive-foreground: var(--color-destructive-foreground);
+  --color-chart-planned: var(--color-chart-planned);
+  --color-chart-earned: var(--color-chart-earned);
+  --color-chart-actual: var(--color-chart-actual);
+  --color-chart-forecast: var(--color-chart-forecast);
+  --color-chart-grid: var(--color-chart-grid);
+  --color-sidebar: var(--color-sidebar);
+  --color-sidebar-foreground: var(--color-sidebar-foreground);
+  --color-sidebar-muted: var(--color-sidebar-muted);
+  --color-sidebar-border: var(--color-sidebar-border);
+  --color-sidebar-active: var(--color-sidebar-active);
+  --color-sidebar-active-border: var(--color-sidebar-active-border);
+
+  --font-sans: var(--font-ibm-plex-sans), var(--font-ibm-plex-arabic), system-ui, sans-serif;
+  --font-arabic: var(--font-ibm-plex-arabic), var(--font-ibm-plex-sans), system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: calc(var(--header-height) + 16px);
+    scroll-padding-bottom: 72px;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  html[dir="rtl"] body {
+    font-family: var(--font-arabic);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
